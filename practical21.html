@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>College Fest 2026</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, sans-serif; text-align: center; background: #f4f6fb; }
+    header { background: #17365d; color: white; padding: 20px; }
+    .gallery { display: flex; flex-wrap: wrap; gap: 15px; padding: 15px; }
+    .gallery img { flex: 1 1 280px; min-width: 0; width: 100%; height: auto; }
+    video, audio { display: block; margin: 15px auto; width: 90%; max-width: 500px; }
+    @media (max-width: 600px) {
+      h1 { font-size: 1.4rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Annual College Fest</h1>
+    <p>Music, dance and tech events</p>
+  </header>
+
+  <main class="gallery">
+    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='350'%3E%3Crect width='600' height='350' fill='%23e67e22'/%3E%3Ctext x='300' y='185' font-size='45' fill='white' text-anchor='middle'%3EMusic Night%3C/text%3E%3C/svg%3E"
+         alt="Music Night banner" width="600" height="350">
+    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='350'%3E%3Crect width='600' height='350' fill='%238e44ad'/%3E%3Ctext x='300' y='185' font-size='45' fill='white' text-anchor='middle'%3EDance Show%3C/text%3E%3C/svg%3E"
+         alt="Dance Show banner" width="600" height="350" loading="lazy">
+  </main>
+
+  <section>
+    <h2>Highlights</h2>
+    <video controls preload="none">
+      <source src="event.mp4" type="video/mp4">
+      Your browser does not support video.
+    </video>
+    <audio controls preload="none">
+      <source src="welcome.mp3" type="audio/mpeg">
+      Your browser does not support audio.
+    </audio>
+  </section>
+</body>
+</html>
